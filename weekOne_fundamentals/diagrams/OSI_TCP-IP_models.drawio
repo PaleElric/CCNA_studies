@@ -1,0 +1,190 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="LIXG_H92v9ofHkOmvrQh">
+    <mxGraphModel dx="1557" dy="2016" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E49iTomQr2B55sJBEInr-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Session&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-13" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Transport&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-15" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Presentation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-16" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Application&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-17" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Network&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-18" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFD1A7;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data Link&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-19" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Physical&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="100" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-20" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="132.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-21" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="192.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-22" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-23" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Segments&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-25" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font color=&quot;#1a1a1a&quot;&gt;Packets&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="378.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-26" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFD1A7;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Frames&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="280" y="439.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-27" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Bits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="280" y="499.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-28" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Session&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-29" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Transport&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-30" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Presentation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-31" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Application&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-32" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Network&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-33" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFD1A7;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data Link&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-34" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Physical&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="480" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-35" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="132.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-36" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="192.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-37" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="252.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-38" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Segments&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-39" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font color=&quot;#1a1a1a&quot;&gt;Packets&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="378.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-40" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFD1A7;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Frames&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="660" y="439.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-41" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Bits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="660" y="499.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-42" edge="1" parent="1" source="E49iTomQr2B55sJBEInr-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#1A1A1A;" target="E49iTomQr2B55sJBEInr-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;&lt;font style=&quot;color: rgb(0, 0, 0); font-size: 33px;&quot;&gt;OSI&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Layers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;DataUnits&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 4px; background-color: transparent;&quot;&gt;Protocol Data units (PDUs)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Layers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;DataUnits&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 4px; background-color: transparent;&quot;&gt;Protocol Data units (PDUs)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="660" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-48" parent="1" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="730" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-49" parent="1" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;rotation=-180;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="77" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-52" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Transport&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="943" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-54" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Application&lt;/font&gt;" vertex="1">
+          <mxGeometry height="180" width="180" x="943" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-55" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Internet&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="943" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-57" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Physical&lt;/font&gt;" vertex="1">
+          <mxGeometry height="126" width="180" x="943" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-59" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1123" y="192.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-61" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Segments&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1123" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-62" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font color=&quot;#1a1a1a&quot;&gt;Packets&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1123" y="378.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-64" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Bits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="1123" y="472.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-66" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Transport&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="1323" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-68" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Application&lt;/font&gt;" vertex="1">
+          <mxGeometry height="180" width="180" x="1323" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-69" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Internet&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="1323" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-71" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Physical&lt;/font&gt;" vertex="1">
+          <mxGeometry height="126" width="180" x="1323" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-73" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#70DFDD;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1503" y="192.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-75" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#A5E8A9;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Segments&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1503" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-76" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FFFFCC;strokeColor=#1A1A1A;" value="&lt;font color=&quot;#1a1a1a&quot;&gt;Packets&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1503" y="378.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-78" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#FF6666;strokeColor=#1A1A1A;" value="&lt;font style=&quot;color: rgb(26, 26, 26);&quot;&gt;Bits&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="60" x="1503" y="472.5" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-79" edge="1" parent="1" source="E49iTomQr2B55sJBEInr-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#1A1A1A;" target="E49iTomQr2B55sJBEInr-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;span style=&quot;font-size: 33px;&quot;&gt;TCP/IP&lt;/span&gt;&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-81" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Layers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1003" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;DataUnits&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 4px; background-color: transparent;&quot;&gt;Protocol Data units (PDUs)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1123" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Layers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1383" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-84" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;DataUnits&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 4px; background-color: transparent;&quot;&gt;Protocol Data units (PDUs)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1503" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-85" parent="1" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="1573" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="E49iTomQr2B55sJBEInr-86" parent="1" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;rotation=-180;" value="" vertex="1">
+          <mxGeometry height="290" width="10" x="920" y="182.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
